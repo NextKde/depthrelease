@@ -1,0 +1,25 @@
+name: Inspect upstream resources
+on:
+  push:
+    branches: [main]
+    paths: ['resources.json', 'tools/inspect_upstream.py', '.github/workflows/upstream.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Inspect pinned assets and upstream versions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/inspect_upstream.py
+      - name: Upload upstream metadata
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: upstream-resource-report
+          path: reports/
+          if-no-files-found: error

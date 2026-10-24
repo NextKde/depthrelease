@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "runtime_source": "https://github.com/NextKde/NextKde/blob/054538432b96c71697d0bbfbd856af00bc0975e6/services/ai/include/LiquidAI/ModelManager.h",
+  "resources": [
+    {
+      "id": "depth-anything-v2-small-vits-onnx-v1",
+      "purpose": "Depth estimation for spatial and depth wallpapers",
+      "repository": "fabio-sim/Depth-Anything-ONNX",
+      "release_tag": "v2.0.0",
+      "asset_name": "depth_anything_v2_vits_dynamic.onnx",
+      "asset_id": 176548343,
+      "size_bytes": 99092268,
+      "sha256": "46c4e8eeda3a27f34701831b6a2ec7753d7b38779b215acb5633424703deed8f",
+      "upstream_url": "https://github.com/fabio-sim/Depth-Anything-ONNX/releases/download/v2.0.0/depth_anything_v2_vits_dynamic.onnx",
+      "original_project": "https://github.com/DepthAnything/Depth-Anything-V2",
+      "source_license_notices": [
+        "https://github.com/fabio-sim/Depth-Anything-ONNX/blob/main/LICENSE",
+        "https://github.com/DepthAnything/Depth-Anything-V2#license"
+      ],
+      "mirror_url": null
+    },
+    {
+      "id": "isnet-general-use-onnx",
+      "purpose": "Foreground segmentation for depth wallpapers",
+      "repository": "danielgatis/rembg",
+      "release_tag": "v0.0.0",
+      "asset_name": "isnet-general-use.onnx",
+      "asset_id": 101375543,
+      "size_bytes": 178648008,
+      "sha256": "60920e99c45464f2ba57bee2ad08c919a52bbf852739e96947fbb4358c0d964a",
+      "upstream_url": "https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx",
+      "original_project": "https://github.com/xuebinqin/DIS",
+      "source_license_notices": [
+        "https://github.com/danielgatis/rembg/blob/main/LICENSE.txt",
+        "https://github.com/xuebinqin/DIS/blob/main/LICENSE.md",
+        "https://github.com/xuebinqin/DIS#license"
+      ],
+      "mirror_url": null
+    }
+  ]
+}
